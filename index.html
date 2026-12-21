@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CVD Clinical Air | Ultrassom piezoelétrico + jato profilático</title>
+<meta name="description" content="O Clinical Plus completo, agora com jato profilático: ultrassom piezoelétrico e Air Polishing em um só equipamento. CVDentus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css?v=14">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#topo" class="nav-logo"><img src="img/logo_cvd.png" alt="CVDentus"></a>
+  <nav>
+    <a href="#ultrassom">Ultrassom</a>
+    <a href="#jato">Jato</a>
+    <a href="#tela">Tela</a>
+    <a href="#macro">Macro</a>
+    <a href="#ficha">Ficha técnica</a>
+  </nav>
+  <a class="btn btn-sm" href="#demo">Quero conhecer</a>
+</header>
+<div class="barra" id="barra"></div>
+
+<main id="topo">
+
+<!-- 1. ABERTURA: vídeo controlado pela rolagem -->
+<section class="cena hero" data-cena="hero">
+  <div class="fixo">
+    <canvas class="filme" data-seq="hero" data-ajuste="cobre"></canvas>
+    <div class="veu"></div>
+    <div class="penumbra" id="penumbra"></div>
+    <div class="passo hero-1" data-de="0" data-ate="0.28">
+      <img src="img/logo_air.png" alt="CVD Clinical Air" class="logo-air">
+      <h1>O Clinical Plus completo.<br><strong>Agora com jato.</strong></h1>
+    </div>
+    <div class="passo passo-base" data-de="0.52" data-ate="0.76">
+      <h2>Ultrassom piezoelétrico</h2>
+      <p>Endodontia, Periodontia e Dentística com as pontas de diamante CVD.</p>
+    </div>
+    <div class="passo passo-base" data-de="0.80" data-ate="1.01">
+      <h2>E jato profilático.<br><strong>No mesmo equipamento.</strong></h2>
+    </div>
+    <div class="dica" id="dica">Role para descobrir<span></span></div>
+  </div>
+</section>
+
+<!-- 2. MANIFESTO: palavras acendem com a rolagem -->
+<section class="cena manifesto" data-cena="manifesto">
+  <div class="fixo">
+    <p class="frase" id="frase">Toda a parte clínica + jato,<br>em um aparelho só.<span class="marca"><img src="img/logo_air.png" alt="CVD Clinical Air"></span><em class="slogan">Já é possível fazer assim!</em></p>
+  </div>
+</section>
+
+<!-- 3. SOMA: Clinical + Jato -->
+<section class="cena soma" data-cena="soma">
+  <div class="fixo claro">
+    <h2 class="soma-titulo soma-conta">Clinical Plus + <strong>Jato</strong><span class="resultado"><span aria-hidden="true">=</span><img src="img/logo_air_preta.png" alt="CVD Clinical Air"></span></h2>
+    <div class="soma-palco">
+      <figure class="peca peca-e">
+        <img src="img/luva_us.jpg" alt="Peça de mão de ultrassom CVDentus">
+        <figcaption><b>Clinical Plus</b>Ultrassom piezoelétrico</figcaption>
+      </figure>
+      <span class="mais">+</span>
+      <figure class="peca peca-d">
+        <img src="img/luva_jato.jpg" alt="Peça de mão de Air Polishing">
+        <figcaption><b>Jato</b>Ar, água e pó</figcaption>
+      </figure>
+    </div>
+    <div class="soma-final">
+      <img src="img/v_frente.webp?v=13" alt="CVD Clinical Air visto de frente">
+    </div>
+  </div>
+</section>
+
+<!-- 4. ULTRASSOM -->
+<section class="cena longa" data-cena="ultrassom" id="ultrassom">
+  <div class="fixo">
+    <canvas class="filme" data-seq="ponta" data-ajuste="direita"></canvas>
+    <div class="veu veu-e"></div>
+    <div class="lateral">
+      <span class="rotulo">Ultrassom piezoelétrico</span>
+      <h2>Precisão que<br><strong>você sente na mão.</strong></h2>
+      <ul class="fatos">
+        <li data-em="0.15"><b>25 a 32 kHz</b>Vibração linear, em movimentos microscópicos. A ponta não gira.</li>
+        <li data-em="0.38"><b>10% a 100%</b>Potência ajustada na tela, com irrigação em 6 níveis.</li>
+        <li data-em="0.61"><b>3 especialidades</b>Endo, Perio e Dentística em modos prontos.</li>
+        <li data-em="0.80"><b>Autoclavável</b>A peça de mão vai para a autoclave junto com as pontas.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4b. ULTRASSOM: especialidades e benefícios -->
+<section class="bloco clinico">
+  <div class="largura">
+    <span class="rotulo surge">O lado do ultrassom</span>
+    <h2 class="surge">Um piezo para <strong>várias especialidades.</strong></h2>
+    <div class="espec">
+      <article class="surge"><h3>Endodontia</h3><p>Acesso à câmara pulpar, irrigação ultrassônica passiva (PUI), retropreparo, remoção de núcleos e de limas fraturadas.</p></article>
+      <article class="surge"><h3>Periodontia</h3><p>Raspagem supra e subgengival, alisamento radicular, peeling gengival e procedimentos sem retalho.</p></article>
+      <article class="surge"><h3>Dentística e Prótese</h3><p>Preparo cavitário, biselamento, acabamento de resinas, polimento protético e cimentação.</p></article>
+      <article class="surge"><h3>Odontopediatria e Estética</h3><p>Procedimentos minimamente invasivos, com menor trauma aos tecidos.</p></article>
+    </div>
+    <div class="ganhos">
+      <div class="surge"><b>Mais conforto</b>Menos ruído e vibração que a alta rotação.</div>
+      <div class="surge"><b>Mais controle</b>Oscilação linear, com desgaste mínimo e bom acabamento.</div>
+      <div class="surge"><b>Campo irrigado</b>A cavitação ajuda na limpeza da área de trabalho.</div>
+      <div class="surge"><b>Menos troca de ponta</b>Com diamante CVD, a ponta dura mais.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. DIAMANTE -->
+<section class="cena" data-cena="diamante">
+  <div class="fixo diamante">
+    <div class="diamante-img"><img src="img/diamante.jpg" alt="Ponta ultrassônica com diamante CVD"></div>
+    <div class="diamante-texto">
+      <span class="rotulo">Pontas CVDentus</span>
+      <h2>Não é diamante colado.<br><strong>É diamante cultivado na ponta.</strong></h2>
+      <p>No processo CVD, o diamante cresce átomo por átomo sobre a haste e forma uma camada contínua. Não há grãos presos em metal que se soltam com o uso, e por isso a ponta mantém a capacidade de corte por mais tempo.</p>
+      <ul class="props">
+        <li>Durabilidade até 30 vezes maior que a de pontas convencionais</li>
+        <li>Quimicamente inerte, não corrosivo e biocompatível</li>
+        <li>Preserva os tecidos moles</li>
+      </ul>
+      <p class="nota">As pontas são o que torna o conjunto CVDentus diferente: equipamento e diamante pensados para trabalhar juntos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MACRO: mergulho nos detalhes -->
+<section class="cena macro-cine" data-cena="macro" id="macro">
+  <div class="fixo">
+    <figure><img src="img/macro/c00.jpg" alt="Macro: Diamante de verdade." loading="lazy"><figcaption><span class="rotulo">Ultrassom</span><h2>Diamante<br><strong>de verdade.</strong></h2></figcaption></figure>
+    <figure><img src="img/macro/c01_diamante.jpg" alt="Macro: Fina para chegar onde precisa." loading="lazy"><figcaption><span class="rotulo">Ultrassom</span><h2>Fina para chegar<br><strong>onde precisa.</strong></h2></figcaption></figure>
+    <figure><img src="img/macro/c02.jpg" alt="Macro: Encaixe firme e preciso." loading="lazy"><figcaption><span class="rotulo">Ultrassom</span><h2>Encaixe<br><strong>firme e preciso.</strong></h2></figcaption></figure>
+    <figure><img src="img/macro/c03.jpg" alt="Macro: Sua clínica completa." loading="lazy"><figcaption><span class="rotulo">CVD Clinical Air</span><h2>Sua clínica<br><strong>completa.</strong></h2></figcaption></figure>
+    <figure><img src="img/macro/c04.jpg" alt="Macro: É daqui que sai o jato." loading="lazy"><figcaption><span class="rotulo">Jato</span><h2>É daqui que<br><strong>sai o jato.</strong></h2></figcaption></figure>
+    <figure><img class="larga" src="img/macro/c05_jato_logo.jpg" alt="Macro: Metal por fora, leveza na mão." loading="lazy"><figcaption><span class="rotulo">Peça de jato</span><h2>Metal por fora,<br><strong>leveza na mão.</strong></h2></figcaption></figure>
+    <figure><img src="img/macro/c06.jpg" alt="Macro: Um toque e está pronto." loading="lazy"><figcaption><span class="rotulo">Tela</span><h2>Um toque<br><strong>e está pronto.</strong></h2></figcaption></figure>
+  </div>
+</section>
+
+<!-- 6. JATO -->
+<section class="cena longa" data-cena="jato" id="jato">
+  <div class="fixo">
+    <canvas class="filme" data-seq="jato" data-ajuste="esquerda"></canvas>
+    <div class="veu veu-d"></div>
+    <div class="lateral direita">
+      <span class="rotulo">Air Polishing</span>
+      <h2>O jato que<br><strong>completa a consulta.</strong></h2>
+      <ul class="fatos">
+        <li data-em="0.15"><b>Ar, água e pó</b>Profilaxia por jato, com peça de mão própria e leve.</li>
+        <li data-em="0.38"><b>Dois pré-ajustes</b>Limpeza ou Polimento com um toque. Se quiser, ajuste ar e água.</li>
+        <li data-em="0.61"><b>Pó de glicina</b>PT-X6 CVDentus, com partículas de 25 µm.</li>
+        <li data-em="0.80"><b>Sem eletrônica na peça</b>Funcionamento pneumático e esterilização em autoclave.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6b. JATO EM AÇÃO: vídeo na boca -->
+<section class="bloco acao" id="acao">
+  <div class="largura">
+    <span class="rotulo surge">Air Polishing</span>
+    <h2 class="surge">Veja o jato <strong>em ação.</strong></h2>
+    <p class="surge">O evidenciador mostra onde está o biofilme. O jato remove, dente a dente.</p>
+    <figure class="surge">
+      <video id="video-acao" src="video/jato_em_acao.mp4?v=2" poster="video/jato_em_acao.jpg?v=2" muted loop playsinline controls preload="metadata" aria-label="Jato profilático removendo o evidenciador de biofilme dos dentes"></video>
+      <figcaption>Imagem ilustrativa.</figcaption>
+    </figure>
+  </div>
+</section>
+<script>
+(function(){
+  var v=document.getElementById('video-acao');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  new IntersectionObserver(function(e){
+    if(e[0].isIntersecting){var p=v.play();if(p)p.catch(function(){});}else v.pause();
+  },{threshold:0.4}).observe(v);
+})();
+</script>
+
+<!-- 7. TELA: os 4 modos -->
+<section class="cena muito-longa" data-cena="tela" id="tela">
+  <div class="fixo tela">
+    <div class="tela-cab">
+      <span class="rotulo">Tela de toque</span>
+      <h2>Quatro modos. <strong>Um toque.</strong></h2>
+    </div>
+    <div class="tela-palco">
+      <div class="display">
+        <img class="on" src="img/tela_perio.jpg" alt="Tela do CVD Clinical Air com o modo Perio aceso">
+        <img src="img/tela_endo.jpg" alt="Modo Endo aceso">
+        <img src="img/tela_dentistica.jpg" alt="Modo Dentística aceso">
+        <img src="img/tela_airpolishing.jpg" alt="Modo Air Polishing aceso">
+      </div>
+      <div class="modos">
+        <article class="modo"><h3>Perio</h3><p>Raspagem e debridamento com ultrassom, no começo da consulta de manutenção.</p></article>
+        <article class="modo"><h3>Endo</h3><p>Ajuste próprio para os procedimentos de endodontia.</p></article>
+        <article class="modo"><h3>Dentística</h3><p>Preparos conservadores com as pontas de diamante CVD.</p></article>
+        <article class="modo"><h3>Air Polishing</h3><p>Toque e troque para o jato. Sem desconectar nada e sem mudar de aparelho.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. GIRO DO EQUIPAMENTO -->
+<section class="cena muito-longa" data-cena="giro">
+  <div class="fixo claro giro">
+    <div class="giro-cab"><span class="rotulo">Por todos os lados</span><h2>Pensado para <strong>a sua bancada.</strong></h2></div>
+    <div class="giro-palco">
+      <img src="img/v_frente.webp?v=13" alt="Vista frontal">
+      <img src="img/v_esq.webp?v=11" alt="Vista lateral esquerda">
+      <img src="img/v_tras34.webp?v=11" alt="Vista traseira em três quartos">
+      <img src="img/v_tras.webp?v=12" alt="Vista traseira">
+      <img src="img/v_dir.webp?v=11" alt="Vista lateral direita">
+    </div>
+    <div class="giro-legendas">
+      <p><b>Tudo à frente</b>Tela central, uma peça de mão de cada lado.</p>
+      <p><b>Peça de ultrassom</b>À esquerda, no suporte, ligada ao conector frontal.</p>
+      <p><b>Dois reservatórios</b>Líquido com escala e câmara de pó com visor de nível.</p>
+      <p><b>Traseira organizada</b>Entrada de ar com separador de água, energia bivolt e pedal com fio.</p>
+      <p><b>Peça de jato</b>À direita, pronta para entrar em ação.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. DETALHES: rolagem horizontal -->
+<section class="cena muito-longa" data-cena="detalhes">
+  <div class="fixo detalhes">
+    <div class="detalhes-cab"><h2>Cada detalhe <strong>trabalha por você.</strong></h2></div>
+    <div class="trilho" id="trilho">
+      <figure><img src="img/d_agua.jpg" alt=""><figcaption><b>Reservatório de líquido</b>Transparente e com escala em mL.</figcaption></figure>
+      <figure><img src="img/d_po.jpg" alt=""><figcaption><b>Câmara de pó</b>Visor com marca de nível máximo.</figcaption></figure>
+      <figure><img src="img/d_potencia.jpg" alt=""><figcaption><b>Potência visível</b>Você sabe o que está usando num relance.</figcaption></figure>
+      <figure><img src="img/d_moldura.jpg" alt=""><figcaption><b>Moldura prata</b>Superfície lisa, fácil de higienizar.</figcaption></figure>
+      <figure><img src="img/d_conector.jpg" alt=""><figcaption><b>Conector metálico</b>Desenhado para impedir o encaixe errado.</figcaption></figure>
+      <figure><img src="img/d_filtro.jpg" alt=""><figcaption><b>Separador de ar e água</b>Protege o jato da umidade do compressor.</figcaption></figure>
+      <figure><img src="img/d_suporte.jpg?v=11" alt=""><figcaption><b>Suporte lateral</b>A peça sempre no mesmo lugar.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- MACRO: parede de fotos -->
+<section class="parede" id="parede">
+  <div class="parede-cab"><span class="rotulo surge">De muito perto</span><h2 class="surge">Olhe o quanto <strong>quiser.</strong></h2><p class="surge">Toque em uma foto para ampliar.</p></div>
+  <div class="colunas">
+    <div class="coluna">
+      <button type="button" data-grande="img/macro/p00g.jpg"><img src="img/macro/p00.jpg" alt="Diamante CVD" loading="lazy"><span>Diamante CVD</span></button>
+      <button type="button" data-grande="img/macro/p01g.jpg"><img src="img/macro/p01.jpg" alt="Tela de toque" loading="lazy"><span>Tela de toque</span></button>
+      <button type="button" data-grande="img/macro/p02g.jpg"><img src="img/macro/p02.jpg" alt="Bico do jato" loading="lazy"><span>Bico do jato</span></button>
+      <button type="button" data-grande="img/macro/p03g.jpg"><img src="img/macro/p03.jpg" alt="Separador de ar e água" loading="lazy"><span>Separador de ar e água</span></button>
+    </div>
+    <div class="coluna">
+      <button type="button" data-grande="img/macro/p10g.jpg"><img src="img/macro/p10.jpg" alt="Bico do jato" loading="lazy"><span>Bico do jato</span></button>
+      <button type="button" data-grande="img/macro/p11g.jpg"><img src="img/macro/p11.jpg" alt="Peça de ultrassom" loading="lazy"><span>Peça de ultrassom</span></button>
+      <button type="button" data-grande="img/macro/p12g.jpg"><img src="img/macro/p12.jpg" alt="Potência" loading="lazy"><span>Potência</span></button>
+      <button type="button" data-grande="img/macro/p13g.jpg"><img src="img/macro/p13.jpg" alt="Mangueira" loading="lazy"><span>Mangueira</span></button>
+    </div>
+    <div class="coluna">
+      <button type="button" data-grande="img/macro/p20g.jpg"><img src="img/macro/p20.jpg" alt="Tampa da câmara de pó" loading="lazy"><span>Tampa da câmara de pó</span></button>
+      <button type="button" data-grande="img/macro/p21g.jpg"><img src="img/macro/p21.jpg" alt="Ponta na mão" loading="lazy"><span>Ponta na mão</span></button>
+      <button type="button" data-grande="img/macro/p22g.jpg"><img src="img/macro/p22.jpg" alt="Ponta com diamante" loading="lazy"><span>Ponta com diamante</span></button>
+      <button type="button" data-grande="img/macro/p23g.jpg"><img src="img/macro/p23.jpg" alt="Moldura prata" loading="lazy"><span>Moldura prata</span></button>
+    </div>
+    <div class="coluna">
+      <button type="button" data-grande="img/macro/p30g.jpg"><img src="img/macro/p30.jpg" alt="Ultrassom no suporte" loading="lazy"><span>Ultrassom no suporte</span></button>
+      <button type="button" data-grande="img/macro/p31g.jpg"><img src="img/macro/p31.jpg" alt="Reservatório com escala" loading="lazy"><span>Reservatório com escala</span></button>
+      <button type="button" data-grande="img/macro/p32g.jpg"><img src="img/macro/p32.jpg" alt="Jato na mão" loading="lazy"><span>Jato na mão</span></button>
+      <button type="button" data-grande="img/macro/p33g.jpg"><img src="img/macro/p33.jpg" alt="Conector" loading="lazy"><span>Conector</span></button>
+    </div>
+  </div>
+</section>
+<dialog class="lupa" id="lupa"><img src="data:," alt=""><button type="button" aria-label="Fechar">×</button></dialog>
+
+<!-- 11. PILARES -->
+<section class="bloco pilares">
+  <div class="largura">
+    <h2 class="surge">Diamante no DNA. <strong>Três compromissos.</strong></h2>
+    <div class="trio">
+      <article class="surge"><h3>Precisão</h3><p>Vibração linear e controle fino de potência para trabalhar onde é preciso.</p></article>
+      <article class="surge"><h3>Preservação</h3><p>Abordagem minimamente invasiva, que respeita o tecido sadio quando bem indicada.</p></article>
+      <article class="surge"><h3>Previsibilidade</h3><p>Modos prontos e ajustes na tela para repetir a sua técnica em toda consulta.</p></article>
+    </div>
+    <p class="origem surge">Fabricado no Brasil, em São José dos Campos, pela CVD Vale: pioneira em soluções em diamante.</p>
+  </div>
+</section>
+
+<!-- 12. FICHA TÉCNICA -->
+<section class="bloco ficha" id="ficha">
+  <div class="largura duas">
+    <div class="surge">
+      <h2>Ficha <strong>técnica</strong></h2>
+      <dl>
+        <div><dt>Ultrassom</dt><dd>25 a 32 kHz · 10 W</dd></div>
+        <div><dt>Potência</dt><dd>10% a 100%</dd></div>
+        <div><dt>Irrigação</dt><dd>1 a 6</dd></div>
+        <div><dt>Ar comprimido</dt><dd>5 a 6 bar (0,5 a 0,6 MPa)</dd></div>
+        <div><dt>Alimentação</dt><dd>127–220 V~ · 50/60 Hz · 41–51 VA</dd></div>
+        <div><dt>Operação</dt><dd>Não contínua: 10 min ligado / 5 min desligado</dd></div>
+        <div><dt>Classificação</dt><dd>Classe I · IP21 · parte aplicada tipo B</dd></div>
+        <div><dt>Dimensões</dt><dd>310 × 115 × 330 mm</dd></div>
+        <div><dt>Peso</dt><dd>2,99 kg</dd></div>
+      </dl>
+    </div>
+    <div class="surge">
+      <h2>O que <strong>vem junto</strong></h2>
+      <ul class="caixa">
+        <li>Unidade principal</li>
+        <li>Peça de mão piezoelétrica</li>
+        <li>Peça de mão Air Polishing</li>
+        <li>Reservatório de pó</li>
+        <li>Reservatório de líquido</li>
+        <li>Pedal de acionamento com fio</li>
+        <li>Cabo de alimentação</li>
+        <li>Guia rápido de instalação</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 13. PERGUNTAS -->
+<section class="bloco faq">
+  <div class="largura estreita">
+    <h2 class="surge">Perguntas <strong>frequentes</strong></h2>
+    <details class="surge"><summary>Preciso de compressor?</summary><p>Sim, para o jato. A linha de ar comprimido é ligada na traseira, com pressão entre 5 e 6 bar.</p></details>
+    <details class="surge"><summary>Qual pó devo usar?</summary><p>Somente o pó recomendado pela CVDentus, respeitando o nível máximo da câmara.</p></details>
+    <details class="surge"><summary>O que vai para a autoclave?</summary><p>Peças de mão, pontas e chave catraca, a 127 °C por 30 minutos ou conforme o fabricante da autoclave, no máximo 135 °C. Não use estufa. Antes de esterilizar a peça de polimento, destaque a parte superior do encaixe.</p></details>
+    <details class="surge"><summary>Qual líquido vai no reservatório?</summary><p>De preferência água destilada ou purificada. Higienize o reservatório antes de cada uso.</p></details>
+    <details class="surge"><summary>Funciona em 110 V e 220 V?</summary><p>Sim. A fonte é bivolt automática.</p></details>
+    <details class="surge"><summary>Há contraindicação?</summary><p>O uso não é recomendado para portadores de marca-passo. Leia o manual completo antes de usar.</p></details>
+  </div>
+</section>
+
+<!-- 14. CHAMADA FINAL -->
+<section class="cena curta" data-cena="final" id="demo">
+  <div class="fixo final">
+    <img class="final-img" src="img/azul.jpg" alt="CVD Clinical Air sobre pedra com luz azul">
+    <div class="final-texto">
+      <span class="rotulo">CIOSP 2027 · 27 a 30 de janeiro · São Paulo</span>
+      <h2 class="slogan">Já é possível<br><strong>fazer assim.</strong></h2>
+      <p>Conheça o CVD Clinical Air de perto e fale com a nossa equipe.</p>
+      <div class="botoes">
+        <a class="btn" href="mailto:sac@cvdentus.com.br?subject=Quero%20conhecer%20o%20CVD%20Clinical%20Air">Quero uma demonstração</a>
+      </div>
+      <p class="contato">SAC +55 12 3944-1126 · sac@cvdentus.com.br</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo_cvd.png" alt="CVDentus">
+  <p>Equipamento de Ultrassom de Uso Odontológico Médico Hospitalar · Modelo Clinical Plus Polishing · Registro ANVISA nº 80179320007<br>
+  Clorovale Diamantes Ind. e Com. LTDA · CNPJ 65.478.018/0001-49 · Estrada José Augusto Teixeira, 500 · São José dos Campos/SP<br>
+  Responsável técnico: Luis Francisco Bonetti · CREA 5061621860<br>
+  Material destinado a profissionais de Odontologia. Não use pressão excessiva e leia o manual antes do uso. Imagens ilustrativas.</p>
+</footer>
+
+<script src="pagina.js?v=19"></script>
+</body>
+</html>
